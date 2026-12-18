@@ -4,8 +4,8 @@ Information Systems @ Universidade Federal de Uberlândia · PT · ENG · 中文
 
 I write AI kernels for Chinese hardware such as TileLang, Ascend NPUs.
 
-I'm porting DeepSeek TileKernels to Ascend 910B (A2) with tilelang-ascend → [repo]
-I've got an undergraduate research on RL-trained LLMs (paper in progress).
+I'm porting DeepSeek TileKernels to Ascend 910B (A2) with tilelang-ascend → [repo]<br>
+I've got an undergraduate research on RL-trained LLMs (paper in progress).<br>
 Stack: C/C++, Python, TileLang, Ascend C, PyTorch.
 
 正在把DeepSeek的TileKernels移植到昇腾910B. 欢迎交流.
