@@ -1,16 +1,13 @@
-## Hi there 👋
+# Eduardo Souza Rocha · 何屿
 
-<!--
-**hfmi0dzjc/hfmi0dzjc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Systems @ Universidade Federal de Uberlândia · PT · ENG · 中文 OK
 
-Here are some ideas to get you started:
+I write AI kernels for Chinese hardware such as TileLang, Ascend NPUs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm porting DeepSeek TileKernels to Ascend 910B (A2) with tilelang-ascend → [repo]
+I've got an undergraduate research on RL-trained LLMs (paper in progress).
+Stack: C/C++, Python, TileLang, Ascend C, PyTorch.
+
+正在把DeepSeek的TileKernels移植到昇腾910B. 欢迎交流.
+
+📫 [Email](mailto:eduardosozuarochaaa@gmail.com) `eduardosouzarochaaa@gmail.com`
